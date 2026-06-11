@@ -1,0 +1,71 @@
+.testimonials { background: var(--white); }
+.test-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+ 
+
+
+.test-stars { color: #FBBF24; font-size: 0.9rem; margin-bottom: 12px; letter-spacing: 2px; }
+ 
+.test-text {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 18px;
+  font-style: italic;
+}
+ 
+.test-author { display: flex; align-items: center; gap: 12px; }
+ 
+.test-avatar {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.9rem;
+  color: var(--white);
+  flex-shrink: 0;
+}
+ 
+.av1 { background: var(--blue); }
+.av2 { background: var(--accent); }
+.av3 { background: var(--green); }
+ 
+.test-name { font-size: 0.9rem; font-weight: 600; color: var(--text); }
+.test-role { font-size: 0.75rem; color: var(--text-muted); }
+ 
+.section-center {
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.home-icon{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 45px;
+    height: 45px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 22px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+body{
+    background-color: rgb(209, 154, 225);
+}
+.test-card{
+    background: #fff;
+    border: 2px solid #8a2be2;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+

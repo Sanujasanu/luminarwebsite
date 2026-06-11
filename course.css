@@ -1,0 +1,103 @@
+.courses { background: var(--white); }
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+ 
+}
+ 
+.course-card{
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 25px;
+    background: #fff;
+    transition: 0.3s ease;
+}
+
+
+.course-header {
+  padding: 22px 22px 0;
+  display: flex; gap: 14px; align-items: flex-start;
+}
+.course-icon {
+  width: 48px; height: 48px;
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  color:violet;
+}
+ 
+.ci-blue   { background: #EEF2FF; }
+.ci-orange { background: #FFF3EE; }
+.ci-green  { background: #EDFDF4; }
+.ci-purple { background: #F5F0FF; }
+.ci-teal   { background: #E6FAFA; }
+.ci-red    { background: #FFF0F0; }
+ 
+.course-name {
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1rem; font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.course-meta { font-size: 0.78rem; color: var(--text-muted); }
+ 
+.course-body { padding: 14px 22px 18px; }
+.course-body p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 14px; }
+ 
+.course-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.ctag {
+  font-size: 0.7rem; font-weight: 600;
+  background: var(--bg);
+  color: var(--blue);
+  padding: 3px 9px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+ 
+.course-footer {
+  padding: 12px 22px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.course-duration { font-size: 0.78rem; color: var(--text-muted); }
+.course-link {
+  font-size: 0.82rem; font-weight: 600;
+  color: var(--blue);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.course-link:hover { color: var(--accent); }
+
+.section-center {
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background-color:rgb(228, 168, 231);
+}
+.home-icon{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 45px;
+    height: 45px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 22px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.home-icon:hover{
+    background: #f5f5f5;
+}
+h2{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

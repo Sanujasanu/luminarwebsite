@@ -1,0 +1,45 @@
+.placements { background: var(--bg); }
+.company-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.company-box {
+    border: 2px solid #8a2be2;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    background: #fff;
+}
+
+.company-box:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  box-shadow: 0 4px 14px rgba(26,79,186,0.1);
+}
+.section-center {
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+body{
+    background-color: rgb(235, 180, 237);
+}
+.home-icon{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 45px;
+    height: 45px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 22px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
